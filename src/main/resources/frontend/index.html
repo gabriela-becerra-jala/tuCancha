@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TuCancha</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>TuCancha</h1>
+    <p>Reserva de canchas de fútbol, de 08:00 a 23:00</p>
+  </header>
+  <main>
+    <section>
+      <h2>Nueva reserva</h2>
+      <form id="formulario" novalidate>
+        <label>Cancha
+          <select id="cancha" name="cancha">
+            <option value="1">Cancha 1</option>
+            <option value="2">Cancha 2</option>
+            <option value="3">Cancha 3</option>
+          </select>
+        </label>
+        <label>Fecha <input id="fecha" name="fecha" type="date"></label>
+        <label>Hora de inicio <input id="horaInicio" name="horaInicio" type="number" value="10"></label>
+        <label>Duración (horas) <input id="duracion" name="duracion" type="number" value="1"></label>
+        <button id="reservar" type="submit">Reservar</button>
+      </form>
+      <p id="mensaje" role="status"></p>
+    </section>
+    <section>
+      <h2>Reservas</h2>
+      <div class="tabla">
+        <table>
+          <thead>
+            <tr><th>N.º</th><th>Cancha</th><th>Fecha</th><th>Horario</th><th>Total (Bs)</th><th>Estado</th><th></th></tr>
+          </thead>
+          <tbody id="reservas"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

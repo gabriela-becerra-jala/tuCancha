@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #1c2b24; background: #f4f6f3; }
+header { background: #14532d; color: #fff; padding: 20px 24px; }
+header h1 { margin: 0; font-size: 26px; }
+header p { margin: 0; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; display: grid; gap: 24px; }
+section { background: #fff; border: 1px solid #d5ddd6; border-radius: 8px; padding: 20px; min-width: 0; }
+h2 { margin: 0 0 16px; font-size: 19px; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; align-items: end; }
+label { display: grid; gap: 4px; font-size: 14px; }
+input, select, button { font: inherit; height: 42px; padding: 0 12px; border: 1px solid #8a998e; border-radius: 6px; background: #fff; color: inherit; width: 100%; }
+button { background: #14532d; border-color: #14532d; color: #fff; cursor: pointer; }
+button.secundario { background: #fff; color: #14532d; height: 34px; width: auto; }
+#mensaje { margin: 16px 0 0; min-height: 24px; font-weight: 600; }
+#mensaje.exito { color: #14532d; }
+#mensaje.error { color: #b01c1c; }
+.tabla { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e3e9e4; white-space: nowrap; }
+th { font-size: 14px; }
